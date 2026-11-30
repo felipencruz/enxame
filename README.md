@@ -1,8 +1,8 @@
 # Enxame
 
-Código da monografia "Extração web auto-reparável orquestrada por um time de agentes de IA para
-inteligência de demanda multi-marketplace no e-commerce (Enxame)", do MBA em Big Data, Business
-Intelligence e Business Analytics (MB3B) da Escola Politécnica da UFRJ, 2026.
+Código da monografia "Enxame: extração web autorreparável com agentes de IA e integração de sinais
+de demanda no e-commerce", do MBA em Big Data, Business Intelligence e Business Analytics (MB3B)
+da Escola Politécnica da UFRJ, 2026.
 
 Autor: Felipe Nascimento da Cruz. Orientador: Manoel Villas Bôas Junior.
 
@@ -25,6 +25,9 @@ cópia.
 Por isso dá para rodar o código, mas não os passos que leem esse dado. Nos testes dos agentes, 31
 dos 200 leem as páginas gravadas e aparecem como pulados; com as páginas presentes, os 200
 passaram em 09/11/2026.
+
+O Quadro A1.1, no Apêndice 1 da monografia, separa o que se reproduz só com este repositório do
+que depende de arquivo privado.
 
 ## Como rodar
 
